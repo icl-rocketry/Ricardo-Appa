@@ -774,7 +774,7 @@
         "uuid": "7db990e4-92e1-4f99-b4d2-435bbec1ba83"
       }
     ],
-    "used_designators": "#PWR16,#PWR28,#PWR46,#PWR51,C12,C18-19,C28,U6-7",
+    "used_designators": "#PWR16,#PWR28,#PWR46,#PWR51-87,C12,C18-19,C28-36,D3-7,D11-14,D16-20,Firing1,Firing_2-4,J3-6,Q1-6,R19-39,TP3,TP7,U6-9",
     "variants": []
   },
   "sheets": [
@@ -797,6 +797,14 @@
     [
       "e108f3cb-9168-4175-9100-2793d7df1c46",
       "IMU"
+    ],
+    [
+      "fdba7f26-fa04-49c9-a512-b7fdf0d96f88",
+      "Valve Drivers"
+    ],
+    [
+      "e082e66c-58b7-4937-b61a-14ff5cd4e457",
+      "Master Switch"
     ]
   ],
   "text_variables": {},
