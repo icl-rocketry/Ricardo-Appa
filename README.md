@@ -1,15 +1,11 @@
-# Ricardo Board Template
-This is a KiCad template including the required components for an ESP32S3 with a USB-C port, a CAN transceiver, as well as logic power input regulation. This is the bare minimum needed for boards in the ricardo ecosystem. If you have followed the [hardware library usage instructions](https://github.com/icl-rocketry/iclr-hw), the hardware libraries will automatically be added to every project started from this template.
+# Appa — Roll Control Board
 
-## Usage
-To use this, clone this repository in your KiCad user templates folder.
+ESP32-S3 board on the Ricardo bus driving 4 cold-gas solenoid valves for roll control.
 
-By default, this folder is:
-
-MacOS - ```/Users/{USERNAME}/Documents/KiCad/8.0/template/```
-
-Windows -  ```%USERPROFILE%/Documents/KiCad/8.0/template```
-
-Linux - ```/home/{USERNAME}/.local/share/kicad/8.0/template```
-
-Then, you will be able to access the template when making a new project in ```KiCad -> File -> New Project from Template... -> User Templates``` 
+**Blocks**
+- Ricardo template: ESP32-S3, USB-C, CAN (SN65HVD230), logic power (LM66200 → MAX77827 → SC4215)
+- Master switch: LM74810 ideal-diode + load switch on +16.8 V, SW-enabled (DEPLOY_EN), OV cutoff ≈21 V
+- Current/voltage monitor: INA219 on a 2 mΩ shunt (I2C, 0x40) + BUS_VMON divider to ADC
+- Valve drivers ×4: BSZ025N04LS low-side, 12 V Zener + Schottky flyback clamp,
+  continuity sense via S-102T (1 mA) + LTV-247 opto → CONT0–3
+- IMU: ICM-20608-G on SPI with data-ready interrupt

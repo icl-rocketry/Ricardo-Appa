@@ -774,7 +774,7 @@
         "uuid": "7db990e4-92e1-4f99-b4d2-435bbec1ba83"
       }
     ],
-    "used_designators": "#PWR16,#PWR28,#PWR46,#PWR51-87,C12,C18-19,C28-36,D3-7,D11-14,D16-20,Firing1,Firing_2-4,J3-6,Q1-6,R19-39,TP3,TP7,U6-9",
+    "used_designators": "#PWR16,#PWR28,#PWR46,#PWR51-87,16VLED1-2,C12,C18-19,C28-36,D3-7,D11-14,D16-20,Firing1,Firing_2-4,J3-6,Q1-6,R19-41,TP3,TP7,U6-9",
     "variants": []
   },
   "sheets": [
