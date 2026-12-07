@@ -2489,7 +2489,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c0a35b75-0e83-4311-add3-5a3930110d30")
-		(property "Reference" "R8"
+		(property "Reference" "R10"
 			(at 118.11 93.98 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2553,7 +2553,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83/00000000-0000-0000-0000-000061942b9a"
-					(reference "R8")
+					(reference "R10")
 					(unit 1)
 				)
 			)
@@ -2571,7 +2571,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c363df37-be76-44cd-846e-5e1010ee0d3e")
-		(property "Reference" "R10"
+		(property "Reference" "R12"
 			(at 162.56 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2635,7 +2635,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83/00000000-0000-0000-0000-000061942b9a"
-					(reference "R10")
+					(reference "R12")
 					(unit 1)
 				)
 			)
@@ -2653,7 +2653,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c4e42d16-8dbe-42af-a61a-faa72b95fe53")
-		(property "Reference" "R9"
+		(property "Reference" "R11"
 			(at 162.56 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2717,7 +2717,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83/00000000-0000-0000-0000-000061942b9a"
-					(reference "R9")
+					(reference "R11")
 					(unit 1)
 				)
 			)
@@ -2893,7 +2893,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "deb2b25e-9fb0-448e-88c5-95a67db1d371")
-		(property "Reference" "JP1"
+		(property "Reference" "JP3"
 			(at 157.48 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2955,7 +2955,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83/00000000-0000-0000-0000-000061942b9a"
-					(reference "JP1")
+					(reference "JP3")
 					(unit 1)
 				)
 			)

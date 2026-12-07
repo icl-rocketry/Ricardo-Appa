@@ -6234,7 +6234,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005dab35d0")
-		(property "Reference" "R3"
+		(property "Reference" "R5"
 			(at 47.2186 186.7916 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6298,7 +6298,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83"
-					(reference "R3")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -6392,7 +6392,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005dab5946")
-		(property "Reference" "C8"
+		(property "Reference" "C9"
 			(at 54.61 173.4566 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6454,7 +6454,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83"
-					(reference "C8")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -7018,7 +7018,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005dc1f7eb")
-		(property "Reference" "R4"
+		(property "Reference" "R6"
 			(at 46.99 14.0716 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7080,7 +7080,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83"
-					(reference "R4")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -7097,7 +7097,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005dff606f")
-		(property "Reference" "JP2"
+		(property "Reference" "JP1"
 			(at 23.622 154.94 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7161,7 +7161,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83"
-					(reference "JP2")
+					(reference "JP1")
 					(unit 1)
 				)
 			)
@@ -7178,7 +7178,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-00005dff8440")
-		(property "Reference" "JP3"
+		(property "Reference" "JP2"
 			(at 52.578 155.702 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7242,7 +7242,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83"
-					(reference "JP3")
+					(reference "JP2")
 					(unit 1)
 				)
 			)
@@ -7259,7 +7259,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000061b02595")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR017"
 			(at 128.27 33.02 0)
 			(hide yes)
 			(show_name no)
@@ -7320,7 +7320,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83"
-					(reference "#PWR018")
+					(reference "#PWR017")
 					(unit 1)
 				)
 			)
@@ -7428,7 +7428,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000061b674e8")
-		(property "Reference" "LED5"
+		(property "Reference" "LED6"
 			(at 63.5 26.543 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7490,7 +7490,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83"
-					(reference "LED5")
+					(reference "LED6")
 					(unit 1)
 				)
 			)
@@ -7507,7 +7507,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000061b6bc0b")
-		(property "Reference" "R7"
+		(property "Reference" "R9"
 			(at 68.58 19.1516 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7569,7 +7569,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83"
-					(reference "R7")
+					(reference "R9")
 					(unit 1)
 				)
 			)
@@ -7665,7 +7665,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0967eaf7-3e4f-4a2f-9d90-7cb2691f23b6")
-		(property "Reference" "TP9"
+		(property "Reference" "TP1"
 			(at 25.7048 55.7784 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7726,7 +7726,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83"
-					(reference "TP9")
+					(reference "TP1")
 					(unit 1)
 				)
 			)
@@ -7743,7 +7743,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0e5822ed-b8d6-4b31-a302-6cc12eae83c1")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR020"
 			(at 167.64 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -7803,7 +7803,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83"
-					(reference "#PWR021")
+					(reference "#PWR020")
 					(unit 1)
 				)
 			)
@@ -7898,7 +7898,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1a7b42e2-7694-46ea-9684-2466f745895b")
-		(property "Reference" "#PWR087"
+		(property "Reference" "#PWR011"
 			(at 54.61 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -7958,7 +7958,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83"
-					(reference "#PWR087")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -7976,7 +7976,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "20704433-8af4-46f1-b747-9bba156a660b")
-		(property "Reference" "C9"
+		(property "Reference" "C10"
 			(at 58.42 128.2762 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8040,7 +8040,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83"
-					(reference "C9")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -8057,7 +8057,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "26d1a292-6b70-4b1b-9eb4-c5a13ac5f215")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR09"
 			(at 53.34 130.81 0)
 			(hide yes)
 			(show_name no)
@@ -8117,7 +8117,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83"
-					(reference "#PWR010")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -8525,7 +8525,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "53d816b2-077d-4de8-9c2d-91adbcde7c2a")
-		(property "Reference" "#PWR017"
+		(property "Reference" "#PWR016"
 			(at 120.65 21.59 0)
 			(hide yes)
 			(show_name no)
@@ -8585,7 +8585,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83"
-					(reference "#PWR017")
+					(reference "#PWR016")
 					(unit 1)
 				)
 			)
@@ -8602,7 +8602,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "546695df-73e1-4969-a6fd-0f651b0b6b4c")
-		(property "Reference" "R18"
+		(property "Reference" "R4"
 			(at 33.02 33.1216 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8664,7 +8664,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83"
-					(reference "R18")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -8841,7 +8841,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6aa95a5f-5812-4d2b-a979-bed0b0732755")
-		(property "Reference" "C10"
+		(property "Reference" "C11"
 			(at 53.34 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8903,7 +8903,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83"
-					(reference "C10")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -9001,7 +9001,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "6bf07b47-b739-431d-9604-64a59c754127")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR021"
 			(at 167.64 144.78 0)
 			(hide yes)
 			(show_name no)
@@ -9061,7 +9061,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83"
-					(reference "#PWR022")
+					(reference "#PWR021")
 					(unit 1)
 				)
 			)
@@ -9160,7 +9160,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "7df6cd87-8765-4692-934e-6b874f7e941f")
-		(property "Reference" "#PWR011"
+		(property "Reference" "#PWR010"
 			(at 53.34 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -9220,7 +9220,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83"
-					(reference "#PWR011")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -9238,7 +9238,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "82497983-d911-4abf-9fd6-1dbf0a0c4b8c")
-		(property "Reference" "#PWR081"
+		(property "Reference" "#PWR022"
 			(at 246.38 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -9299,7 +9299,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83"
-					(reference "#PWR081")
+					(reference "#PWR022")
 					(unit 1)
 				)
 			)
@@ -9394,7 +9394,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a0121dbb-ecca-41b9-9180-84cb9b54d34b")
-		(property "Reference" "R5"
+		(property "Reference" "R3"
 			(at 33.02 22.9616 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9456,7 +9456,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83"
-					(reference "R5")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -9473,7 +9473,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a0a89bb7-6887-4f67-b2d6-1f69767dd9dd")
-		(property "Reference" "C11"
+		(property "Reference" "C12"
 			(at 66.04 144.78 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9535,7 +9535,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83"
-					(reference "C11")
+					(reference "C12")
 					(unit 1)
 				)
 			)
@@ -9633,7 +9633,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "a3c78114-af8a-4a48-81b7-abf99ca103fb")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR019"
 			(at 148.59 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -9693,7 +9693,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83"
-					(reference "#PWR020")
+					(reference "#PWR019")
 					(unit 1)
 				)
 			)
@@ -9866,7 +9866,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b5f8a15d-7a5b-4337-8956-5a18a04c9ca9")
-		(property "Reference" "LED6"
+		(property "Reference" "LED5"
 			(at 67.31 39.37 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9928,7 +9928,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83"
-					(reference "LED6")
+					(reference "LED5")
 					(unit 1)
 				)
 			)
@@ -9945,7 +9945,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "b79adfd9-dbae-480d-ab5a-2a9c412479a2")
-		(property "Reference" "TP10"
+		(property "Reference" "TP2"
 			(at 25.7048 60.8584 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10006,7 +10006,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83"
-					(reference "TP10")
+					(reference "TP2")
 					(unit 1)
 				)
 			)
@@ -10505,7 +10505,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dbeb86c1-3430-45ff-aada-b8f8363dfc26")
-		(property "Reference" "C36"
+		(property "Reference" "C8"
 			(at 49.022 75.946 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10569,7 +10569,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83"
-					(reference "C36")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -10586,7 +10586,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "dca91c2c-b193-4f6f-9fd0-f5c2e3d4265c")
-		(property "Reference" "R40"
+		(property "Reference" "R7"
 			(at 67.31 30.5816 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10648,7 +10648,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83"
-					(reference "R40")
+					(reference "R7")
 					(unit 1)
 				)
 			)
@@ -10908,7 +10908,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "e638ee40-548e-4eb3-ac59-1077645964f9")
-		(property "Reference" "#PWR019"
+		(property "Reference" "#PWR018"
 			(at 135.89 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -10968,7 +10968,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83"
-					(reference "#PWR019")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -10985,7 +10985,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "ef00995f-a4a9-4ee0-9241-3d601b9bfc7e")
-		(property "Reference" "R6"
+		(property "Reference" "R8"
 			(at 67.31 106.68 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11047,7 +11047,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83"
-					(reference "R6")
+					(reference "R8")
 					(unit 1)
 				)
 			)

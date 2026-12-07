@@ -1156,7 +1156,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0e6ac42d-6a94-40bb-a0bd-cbca4fb7b629")
-		(property "Reference" "C19"
+		(property "Reference" "C27"
 			(at 186.69 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1220,7 +1220,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83/e108f3cb-9168-4175-9100-2793d7df1c46"
-					(reference "C19")
+					(reference "C27")
 					(unit 1)
 				)
 			)
@@ -1237,7 +1237,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0fb59dab-3843-4c57-b2e8-e02f5f874b3e")
-		(property "Reference" "#PWR028"
+		(property "Reference" "#PWR050"
 			(at 120.65 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -1297,7 +1297,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83/e108f3cb-9168-4175-9100-2793d7df1c46"
-					(reference "#PWR028")
+					(reference "#PWR050")
 					(unit 1)
 				)
 			)
@@ -1315,7 +1315,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1f473891-ae33-4c27-953e-8ed9c23034df")
-		(property "Reference" "C12"
+		(property "Reference" "C28"
 			(at 198.12 90.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1379,7 +1379,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83/e108f3cb-9168-4175-9100-2793d7df1c46"
-					(reference "C12")
+					(reference "C28")
 					(unit 1)
 				)
 			)
@@ -1397,7 +1397,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "2a4996ee-0b8e-4614-9671-d24505145fb5")
-		(property "Reference" "U7"
+		(property "Reference" "U6"
 			(at 140.97 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1536,7 +1536,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83/e108f3cb-9168-4175-9100-2793d7df1c46"
-					(reference "U7")
+					(reference "U6")
 					(unit 1)
 				)
 			)
@@ -1554,7 +1554,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6a01733b-29eb-4bf9-9e21-826ecae17a37")
-		(property "Reference" "#PWR051"
+		(property "Reference" "#PWR052"
 			(at 171.45 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -1614,7 +1614,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83/e108f3cb-9168-4175-9100-2793d7df1c46"
-					(reference "#PWR051")
+					(reference "#PWR052")
 					(unit 1)
 				)
 			)
@@ -1631,7 +1631,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8567b454-62e7-4142-ad77-3d0c417a77d9")
-		(property "Reference" "C28"
+		(property "Reference" "C26"
 			(at 176.022 97.79 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1695,7 +1695,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83/e108f3cb-9168-4175-9100-2793d7df1c46"
-					(reference "C28")
+					(reference "C26")
 					(unit 1)
 				)
 			)
@@ -1713,7 +1713,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ab8c92be-dfda-4e27-9fea-4fb8619bcbf8")
-		(property "Reference" "#PWR046"
+		(property "Reference" "#PWR051"
 			(at 163.83 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -1773,7 +1773,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83/e108f3cb-9168-4175-9100-2793d7df1c46"
-					(reference "#PWR046")
+					(reference "#PWR051")
 					(unit 1)
 				)
 			)
@@ -1791,7 +1791,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bfc04406-bcd3-42b4-a2f5-5af366553160")
-		(property "Reference" "C18"
+		(property "Reference" "C29"
 			(at 210.82 90.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1855,7 +1855,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83/e108f3cb-9168-4175-9100-2793d7df1c46"
-					(reference "C18")
+					(reference "C29")
 					(unit 1)
 				)
 			)
@@ -1873,7 +1873,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f79f8a4e-110a-412b-974c-0b17e7dffa31")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR053"
 			(at 172.72 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -1933,7 +1933,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83/e108f3cb-9168-4175-9100-2793d7df1c46"
-					(reference "#PWR016")
+					(reference "#PWR053")
 					(unit 1)
 				)
 			)

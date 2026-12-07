@@ -2123,7 +2123,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000061988bf8")
-		(property "Reference" "#PWR031"
+		(property "Reference" "#PWR030"
 			(at 133.35 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -2184,7 +2184,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83/00000000-0000-0000-0000-000061925999"
-					(reference "#PWR031")
+					(reference "#PWR030")
 					(unit 1)
 				)
 			)
@@ -2201,7 +2201,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000061988c01")
-		(property "Reference" "R12"
+		(property "Reference" "R14"
 			(at 129.54 100.33 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2263,7 +2263,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83/00000000-0000-0000-0000-000061925999"
-					(reference "R12")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -2280,7 +2280,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000061988c0e")
-		(property "Reference" "R11"
+		(property "Reference" "R13"
 			(at 123.19 89.0016 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2342,7 +2342,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83/00000000-0000-0000-0000-000061925999"
-					(reference "R11")
+					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -2359,7 +2359,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000061988c18")
-		(property "Reference" "#PWR029"
+		(property "Reference" "#PWR028"
 			(at 96.52 137.16 0)
 			(hide yes)
 			(show_name no)
@@ -2419,7 +2419,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83/00000000-0000-0000-0000-000061925999"
-					(reference "#PWR029")
+					(reference "#PWR028")
 					(unit 1)
 				)
 			)
@@ -2725,7 +2725,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000061a236c4")
-		(property "Reference" "#PWR030"
+		(property "Reference" "#PWR029"
 			(at 116.84 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -2786,7 +2786,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83/00000000-0000-0000-0000-000061925999"
-					(reference "#PWR030")
+					(reference "#PWR029")
 					(unit 1)
 				)
 			)
@@ -2803,7 +2803,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000061ab7cb8")
-		(property "Reference" "TP1"
+		(property "Reference" "TP3"
 			(at 56.8452 97.8916 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2864,7 +2864,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83/00000000-0000-0000-0000-000061925999"
-					(reference "TP1")
+					(reference "TP3")
 					(unit 1)
 				)
 			)
@@ -2881,7 +2881,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000061ab87f3")
-		(property "Reference" "TP2"
+		(property "Reference" "TP4"
 			(at 56.8452 102.9716 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2942,7 +2942,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83/00000000-0000-0000-0000-000061925999"
-					(reference "TP2")
+					(reference "TP4")
 					(unit 1)
 				)
 			)
@@ -2959,7 +2959,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000061b104ea")
-		(property "Reference" "LED6"
+		(property "Reference" "LED7"
 			(at 162.56 87.503 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3021,7 +3021,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83/00000000-0000-0000-0000-000061925999"
-					(reference "LED6")
+					(reference "LED7")
 					(unit 1)
 				)
 			)
@@ -3038,7 +3038,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "00000000-0000-0000-0000-000061b104f0")
-		(property "Reference" "R13"
+		(property "Reference" "R15"
 			(at 154.94 95.3516 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3100,7 +3100,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83/00000000-0000-0000-0000-000061925999"
-					(reference "R13")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -3273,7 +3273,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "c2f1504f-2289-4262-813c-3fe84e327bb6")
-		(property "Reference" "#PWR09"
+		(property "Reference" "#PWR031"
 			(at 129.54 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -3334,7 +3334,7 @@
 		(instances
 			(project "Appa"
 				(path "/7db990e4-92e1-4f99-b4d2-435bbec1ba83/00000000-0000-0000-0000-000061925999"
-					(reference "#PWR09")
+					(reference "#PWR031")
 					(unit 1)
 				)
 			)
